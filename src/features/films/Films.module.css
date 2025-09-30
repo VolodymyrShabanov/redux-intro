@@ -1,0 +1,17 @@
+.containerFilms {
+    margin: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+    display: flex;
+    gap: 20px;
+}
+
+
+.blockFilm {
+    width: 300px;
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}

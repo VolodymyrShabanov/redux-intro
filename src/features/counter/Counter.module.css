@@ -1,0 +1,82 @@
+.container {
+    margin: 20px;
+    width: 500px;
+    border: solid;    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* gap: 20px; */
+}
+
+.title {
+    font-size: 50px;
+    color: blue;
+    text-shadow: 5px 5px 10px;
+}
+
+.block {
+    display: flex;
+    
+}
+.counter {
+    width: auto;
+    min-width: 80px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    background-color: aquamarine;
+    border-radius: 10px;
+    box-shadow: inset 0px 0px 5px;
+
+    
+
+}
+
+.btn, .link {
+    margin: 10px;
+    padding: 10px;
+    width: 145px;
+    background-color: aqua;
+    border: none;
+    border-radius: 10px;
+    font-size: 30px;
+    box-shadow: 
+        0px 8px 10px,
+            0px 0px 5px inset;
+}
+
+.symbol {
+    width: 50px;
+}
+
+.reset {
+    margin: auto 10px;
+    padding: 2px;
+    width: 100px;
+    height: 40px;
+    background-color: lightsalmon;
+}
+
+.link {
+    font-size: 20px;
+    display: block;
+    text-align: center;
+    color: black;
+    background-color: yellowgreen;
+    text-decoration: none;
+}
+
+.age {
+    margin: 20px;
+    width: 150px;
+}
+
+.btn:active, .link:active{
+    box-shadow: 
+        0px 4px 5px,
+           inset 0px 0px 5px;
+    transform: translateY(2px);
+}
